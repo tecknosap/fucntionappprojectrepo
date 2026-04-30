@@ -2,17 +2,7 @@ step "add-subscriptions-to-service-bus-topics" {
     condition = "Variable"
     name = "Add subscriptions to service bus topics"
     properties = {
-<<<<<<< HEAD
         Octopus.Step.ConditionVariableExpression = "#{DeployInfraUsingTerraform}"
-=======
-      "Octopus.Action.RunOnServer" = "true"
-      "Octopus.Action.Script.ScriptSource" = "Inline"
-      "Octopus.Action.Script.Syntax" = "PowerShell"
-      "Octopus.Action.Script.ScriptBody" = <<-EOT
-Write-Host "Adding subscriptions to Service Bus topics"
-# Your logic here
-        EOT
->>>>>>> a9c4139b87d84de5c6bf1b358db026643971a204
     }
 
     action {
@@ -358,7 +348,7 @@ step "grant-apim-access-to-function-app" {
             Octopus.Action.Template.Version = "3"
             Step_ApimServiceName = "#{ApimServiceName}"
             Step_ApimServiceResourceGroupName = "#{ApimServiceResourceGroupName}"
-            Step_FunctionAppName = "#{InxnPrefix}-#{AzureEnvironmentName}-#{ProductName}-func"
+            Step_FunctionAppName = "#{InxnPrefix}-#{AzureEnvironmentName}-#{ProductName}-func}"
             Step_ResourceGroupName = "#{FunctionAppResourceGroup}"
         }
         worker_pool = "function-app-pool"
@@ -412,7 +402,7 @@ step "set-tags" {
     name = "Set Tags"
     properties = {
         Octopus.Step.ConditionVariableExpression = "#{CommaSeparatedKeyValueTags}"
-    }        
+    }
 
     action {
         is_disabled = true
