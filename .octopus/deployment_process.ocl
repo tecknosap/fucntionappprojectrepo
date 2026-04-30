@@ -402,7 +402,7 @@ step "set-tags" {
     name = "Set Tags"
     properties = {
         Octopus.Step.ConditionVariableExpression = "#{CommaSeparatedKeyValueTags}"
-    }
+    }        
 
     action {
         is_disabled = true
