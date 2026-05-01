@@ -1,5 +1,5 @@
 project {
-  name = "fucntionappproject"
+  name = "demo"
   description = "Azure Function App deployment template"
 
   project_group = "FunctionApp"
